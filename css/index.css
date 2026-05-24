@@ -1,0 +1,109 @@
+body{
+    display: flex;
+    flex-wrap: wrap;
+    direction: rtl;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5; /* צבע רקע אחיד לעמוד */
+gap: 1%;
+margin: 0;
+}
+
+
+section{
+    /*  זה הבלוק שרואים בו את התמונה של הילד וכתוב אודות  */
+   justify-content:space-evenly;
+    background-color: rgb(27, 126, 139);;
+        color: white;
+        padding: 10px;
+
+}
+
+p{
+    /* - המילם- שבאודות */
+  font-family: Arial, sans-serif;
+    font-size:large; 
+   
+}
+section img{
+    /* התמונה של הילד */
+       clip-path: circle(40%); /* ממקמים את הכיתוב מעוגל לפי התמונה */
+    float: right; /* שם את התמונה העגולה בצד ימין */
+    shape-outside: circle(45%);  /*  יצוף משמאל, כך שהטקסט יוכל לזרום סביבו. */
+}
+video{
+    z-index: -1;
+    pointer-events: none;
+    /* הסרטון לא מקבל את פעולת העכבר והכפתורים יכולים לעבוד על הסרטון */
+}
+aside {
+    /*   זה התמונות  */
+    display: flex;
+    justify-content:space-evenly; 
+    width: 100%;
+
+}
+aside img{
+    border-radius: 10%;
+    z-index: -1;
+}
+
+  aside img:hover {
+    /* מקטין קצת את התמונה כשנוגעים */
+   transform: scale(0.9);
+   /* עושה קצת צל */
+   box-shadow: 0 6px 12px;
+   /* המהירות של ההקטנה */
+   transition: transform 0.3s, box-shadow 0.3s;
+    }
+nav{
+   /* הכותרת של התמונות */
+  width: 100%;
+    text-align: center;
+    color: rgb(27, 126, 139);
+    font-size: xx-large;
+    font-family: "Alef Hebrew", sans-serif;
+    }
+    
+   
+   
+    @media (max-width:600px) {
+video{
+    order: -3;
+}
+        p {
+            /* אודות */
+            font-size: small;
+            order: 0;
+        }
+    
+        section img {
+            /* התמונה של הילד */
+            float: right;
+            clip-path: circle(40%);
+            shape-outside: circle(45%);
+            height: 250px;
+            width: 250px;
+            order: 0;
+        }
+    
+        aside img {
+            width: 100%;
+           
+            }
+    
+        aside {
+            flex-wrap: wrap;
+            order: -2;
+        }
+        nav{
+            order: -2;
+        }
+        section{
+            order: -1;
+        }
+    
+        
+    }
+
+
+

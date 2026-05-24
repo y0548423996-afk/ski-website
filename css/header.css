@@ -1,0 +1,102 @@
+body{
+    padding-top: 130px; /* מוסיף ריווח מתחת ל-header כדי למנוע חפיפה */
+    box-sizing: border-box; /* עוזר לנהל את הריווח בצורה נכונה */
+}
+header {
+    position: fixed;
+/*תמיד נשאר למעלה */
+    display: flex;
+    width: 100%;
+    background-color: rgb(27, 126, 139);
+    direction: rtl;
+    z-index: 1;
+    flex-direction: column; /* הופך את התוכן לאנכי */
+align-items: center;
+padding: 0 10px; /* רווחים בין הקצה לתוכן */
+top: 0;
+}
+
+header div{
+display: flex;
+justify-content: end;
+align-items: center;
+width: 100%;
+padding: 10px;
+}
+header main a,
+button {
+    height: 50px;
+    padding: 10px 20px; /* מרחיב את הכפתורים */
+    background-color: rgb(27, 126, 139);
+    border: none;
+    text-align: center;
+    color: white;
+}
+button {
+    font-size: large;
+}
+
+button:hover {
+    color: black;
+}
+#logo{
+    width: 130px;
+    height: 130%;
+    border-radius: 50%; 
+    object-fit: cover; /* מאפשר לתמונה להישאר פרופורציונלית */
+    position: absolute;
+    left: 4%; 
+    top: 0; 
+    bottom: 0;
+    
+}
+main h2{
+    color: white;
+    text-align: center;
+    margin: 0;
+    font-size:1.9em;
+}
+
+tfoot{
+    display: flex; 
+    gap: 15px; /* מוסיף רווחים בין הכפתורים */
+    justify-content: center; 
+    margin-top: 10px; /* רווח בין הכותרת לתפריט */
+    width: 100%; 
+}
+
+@media (max-width: 600px) {
+    /* התאמות כלליות ל-header */
+    header {
+        
+        align-items: center;
+        padding: 10px;
+    }
+
+    /* התאמות לתמונה (לוגו) */
+    #logo {
+        width: 100px; /* מקטין את התמונה */
+        height: auto; /* שומר על פרופורציות */
+        left: 3%; 
+        top: 25%; 
+        bottom: unset; /* מבטל מיקום יחסי למטה */
+    }
+
+    /* כותרת */
+    main h2 {
+        font-size: 1.5em; /* מקטין את הגודל של הכותרת */
+        text-align: center;
+    }
+
+    /* התאמות לתפריט */
+    tfoot {
+        gap: 10px; /* רווח קטן יותר בין הכפתורים */
+    }
+
+    header a,
+    header button {   
+    
+        text-align: center;
+        height: 40px; /* מקטין את הגובה של הכפתורים */
+    }
+}

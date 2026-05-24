@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/form.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הרשמה </title>
+</head>
+<body>
+    <header >
+        <!-- זה הקוד של הכפתורים שבראש הדף שתמיד ישארו למעלה -->
+        <div>
+            <img src="../תמונות/לוגו.png" id="logo" >
+            </div>
+            <main>
+                <h2>ski</h2>
+                <tfoot>
+            <a href="./index.html"> <button>דף הבית</button></a>
+            <a href="./index.html#odot"><button>אודות</button></a>
+            <a href="index.html#kesher"><button>צרו קשר</button></a>
+            <a href="./country.html"><button>מה יש אצלינו</button></a>
+            <a href="form.html "><button>הרשמה/תחברות</button></a>
+            </tfoot>
+        </main>
+         </header>
+     <br><br><br><br>
+    <section>
+        <!-- /* כל הטופס */ -->
+<form action="../html/thankyou.html"><br>
+    <fieldset>
+        <legend>
+         <h1>הרשמה לאתר</h1> </legend>
+        <h2>פרטים אישיים</h2>
+         <label for="fname">שם פרטי</label><br> <input type="text" id="fname"  required ><br> 
+         <label for="lname">שם משפחה</label><br> <input type="text" id="lname" required ><br>
+         <label for="tz">תעודת זהות</label><br> <input minlength="9" pattern="[\d]{9}" maxlength="9" required  id="tz"><br> 
+         <label for="Phon">פלאפון</label><br> <input id="phon" required minlength="10" maxlength="10" ><br>
+         <lable>מייל</lable> <br><input type="email" value="@gmail.com" 
+            pattern="[A-Za-z\.\d]+@(gmail.com|[a-z]{3,10}.co.il|[a-z]{3,10}.net)"><br>
+        <lable>תאריך לידה</lable><br><input type="date"> <br>
+        
+            </select> 
+        <h3 id="end1">להתראות!!</h3>
+        <input class="i" type="reset" valu="רענן">
+        <input class="i" type="submit">
+</section>
+</fieldset>
+ </form>
+</body>
+
+</html>
+<!------------------------------------------------------------------------- -->
+   
+      

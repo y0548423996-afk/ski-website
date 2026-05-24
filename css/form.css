@@ -1,0 +1,53 @@
+body{
+    margin: 0;
+    width: 100%;
+    font-family: 'Rubik', sans-serif;
+    background-image: url(../תמונות/סקי\ בארופה.jpeg);
+    background-size: cover; /* תסדר את התמונה כך שתכסה את כל הרקע */
+    background-position: center; /* תמקם את התמונה במרכז */
+    height: 100vh; /* תוודא שהתמונה תכסה את כל הגובה של המסך */
+    direction: rtl;
+}
+fieldset{
+    /* כל הטופס */
+     text-align: center;
+   background-color: rgb(255, 255, 255,0.5);
+    border-radius: 50px;
+    margin: auto;
+   
+    height: auto;
+    width: 80%;
+    max-width: 600px; /*רוחב מקסימלי כדי שהטופס לא ימתח מדי*/
+    padding: 20px; /* הוספת ריווח פנימי */
+    color:rgb(30, 75, 209) ;
+}
+h1{
+    color:rgb(30, 75, 209) ;
+}
+.i{
+    /* עיצוב הכפתורים */
+width: 30%;
+color: rgb(30, 75, 209);
+border-radius: 5%;
+}
+
+
+a:hover,
+a:focus {
+    box-shadow: inset 6.5em 0 0 0 var(--hover);
+}
+@media (max-width:600px) {
+    form{
+        width: 100%; /* הטופס יתפוס 90% מרוחב המסך */
+        margin: auto; /* שמירה על יישור במרכז */
+        padding: 15px; /* התאמת הריווח הפנימי */ 
+    }
+    fieldest{
+        width: 90%; /* רוחב הטופס יקטן במסכים קטנים */
+        padding: 20px; /* התאמת ריווח פנימי */
+        margin: auto; /* שמירה על יישור במרכז */
+    }
+   
+      
+   
+}

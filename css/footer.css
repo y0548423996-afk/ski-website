@@ -1,0 +1,67 @@
+footer {
+    /* צור קשק */
+    display: flex; /*הופך לפלקס */
+    justify-content: center;  /* ממרכז */
+    background-color: rgb(27, 126, 139);;
+    color: white;  /* אותיות לבנות*/
+    text-align: center; /* מילים באמצע*/
+    padding: 20px; /* שוליים*/
+    height: 300px;/*גובה */
+    position: relative; 
+/* מסדר הכל בצורה אנכית */
+    flex-direction: column;
+    width: 100%;
+}
+footer div {
+    display: flex;/*הופך לפלקס */
+    justify-content: center; /* ממרכז */
+        /* הגדל את המרווח בין האייקונים */
+    gap: 40px;
+    margin: 0;  /* שלא יהיו שלויים */
+}
+
+/* טבלה של יצירת קשר */
+table {
+    direction: rtl;
+    text-align: center; /* ממרכז */
+    font-size: x-large;/*  גודל כתב */
+    width: 100%;/*  *רוחב/
+   margin: 0 auto;/* ממרכז את הטבלה */
+border-collapse: collapse;/* מסדר שוליים בין תאים*/
+}
+th {
+    font-size: xx-large; /* כותרת גדולה יותר */
+    font-weight: bold; /* מודגש */
+    padding: 15px; /* ריווח פנימי */
+    color: white; /* צבע טקסט לכותרת */
+}
+td {
+    width: auto; /*  רוחב*/
+    padding: 5px;  /* רווח בין התאים */
+}
+.icon i {
+    font-size: 40px;  /* הגדל את האייקונים ל-40px */
+    color: white;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.icon:hover i {
+    transform: scale(1.3); /* הגדלה של האייקון בעת ריחוף */
+    color: #125394; /* צבע כחול בעת ריחוף */
+}
+
+@media (max-width:600px) {
+
+footer {
+    width: 100%;
+    height: 210px;
+    order: 3;
+}
+table{
+    font-size: small;
+}
+i{
+    width: 20px;
+    height: 20px;
+}
+}
